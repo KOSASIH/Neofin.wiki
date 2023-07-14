@@ -72,7 +72,7 @@ The Neofin API Documentation provides detailed information on the available endp
 
 ## Contributing
 
-We welcome contributions from the community to enhance and improve Neofin. If you're interested in contributing, please read our [Contribution Guidelines](contribution-guidelines.md) for details on how to get started and the development workflow.
+We welcome contributions from the community to enhance and improve Neofin. If you're interested in contributing, please read our [Contribution Guidelines](https://github.com/KOSASIH/.github/blob/master/CONTRIBUTING.md) for details on how to get started and the development workflow.
 
 ## Support
 
